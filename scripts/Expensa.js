@@ -16,7 +16,7 @@ obj =
     "subscriptions" : {
       "com.sereda.Expensa.yrl" : {
         "management_url" : "https://apps.apple.com/account/subscriptions",
-        "expires_date" : "2027-11-01T19:54:02Z",
+        "expires_date" : "2099-11-01T19:54:02Z",
         "is_sandbox" : false,
         "original_purchase_date" : "2026-10-18T19:54:02Z",
         "refunded_at" : null,
@@ -41,7 +41,7 @@ obj =
         "grace_period_expires_date" : null,
         "purchase_date" : "2026-11-01T20:54:02Z",
         "product_identifier" : "com.sereda.Expensa.yrl",
-        "expires_date" : "2027-11-01T19:54:02Z"
+        "expires_date" : "2099-11-01T19:54:02Z"
       }
     },
     "original_purchase_date" : "2026-10-18T19:54:02Z",
