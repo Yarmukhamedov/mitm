@@ -16,13 +16,13 @@ obj =
     "subscriptions" : {
       "lode_premium_yearly" : {
         "original_purchase_date" : "2026-09-18T20:44:43Z",
-        "expires_date" : "2099-09-21T20:44:43Z",
+        "expires_date" : "2030-09-21T20:44:43Z",
         "is_sandbox" : false,
         "refunded_at" : null,
         "store_transaction_id" : "90003473236081",
         "unsubscribe_detected_at" : null,
         "grace_period_expires_date" : null,
-        "period_type" : "normal",
+        "period_type" : "trial",
         "price" : {
           "amount" : 0,
           "currency" : "USD"
